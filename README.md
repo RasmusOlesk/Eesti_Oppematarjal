@@ -11,7 +11,8 @@ Rasmus Olesk
 
 # ERD
 
-<img width="1106" height="628" alt="{32F12D22-D39F-4C73-AAC4-333C972E0C6C}" src="https://github.com/user-attachments/assets/1deea667-f30b-44e2-9092-70b033880df0" />
+<img width="997" height="546" alt="{3BE9E49A-081C-4FB0-B271-A505AFC68CAA}" src="https://github.com/user-attachments/assets/4bde71d2-7454-40fa-850f-b8324fd04c98" />
+
 
 
 
